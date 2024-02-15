@@ -3,4 +3,4 @@ Drones are entities that can deliver items to targeted players after ordering an
 
 **Tip: Do not damage Bimble property**
 
-If a drone is strangely killed by a mob or another entity besides the targeted player. They will receive a personal message from Bimble's customer service team. "Order canceled after losing contact with delivery drone" The player will not receive a refund in **Solari**.
+If a drone is strangely killed by a mob or another entity besides the targeted player. They will receive a personal message from Bimble's customer service team. "Order canceled after losing contact with delivery drone" The player will not receive a refund in Solari.
