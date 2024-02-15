@@ -1,4 +1,4 @@
-**Catalog Console#**
+# **Catalog Console**
 
 The Catalog Console item is how you access the Bimble Hub and see how much **Solari** you have. This is how you purchase items from the Bimble Store, convert items, and access the in game info panel.
 
